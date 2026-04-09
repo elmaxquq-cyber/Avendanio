@@ -9,5 +9,7 @@ package bucles;
  * @author elmax
  */
 public class ej1 {
-    
+    public static void main(String[] args) {
+        
+    }
 }
