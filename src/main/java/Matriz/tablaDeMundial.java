@@ -15,19 +15,19 @@ public class tablaDeMundial {
         
         
         tablero [0][0] = "Argentina";
-        tablero [0][1] = "2";
+        tablero [0][1] = "        2";
         
         tablero [1][0] = "Brasil";
-        tablero [1][1] = "1";
+        tablero [1][1] = "         1";
         
-        tablero [2][0] = "España";
-        tablero [2][1] = "3";
+        tablero [2][0] = "Espania";
+        tablero [2][1] = "         3";
         
         tablero [3][0] = "Mexico";
-        tablero [3][1] = "0";
+        tablero [3][1] = "         0";
         
         tablero [4][0] = "Francia";
-        tablero [4][1] = "4";
+        tablero [4][1] = "         4";
         
         tablero [5][0] = "Alemania";
         tablero [5][1] = "2";
@@ -46,7 +46,7 @@ public class tablaDeMundial {
         
         for (int i = 0; i < tablero.length; i++) {
             for (int j = 0; j < tablero[i].length; j++) {
-                System.out.println("["+tablero[i][j]+"]");
+                System.out.print("["+tablero[i][j]+"]");
             }
             System.out.println();
             
